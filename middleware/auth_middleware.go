@@ -1,7 +1,7 @@
 package middleware
 
 import (
-	"mini-upload-api/utils"
+	"main/utils"
 	"net/http"
 	"strings"
 

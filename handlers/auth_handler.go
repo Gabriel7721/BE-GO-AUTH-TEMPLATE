@@ -1,8 +1,8 @@
 package handlers
 
 import (
-	"mini-upload-api/dto"
-	"mini-upload-api/services"
+	"main/dto"
+	"main/services"
 	"net/http"
 
 	"github.com/gin-gonic/gin"

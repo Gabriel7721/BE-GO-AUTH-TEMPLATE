@@ -1,11 +1,11 @@
 package main
 
 import (
-	"mini-upload-api/config"
-	"mini-upload-api/handlers"
-	"mini-upload-api/middleware"
-	"mini-upload-api/repository"
-	"mini-upload-api/services"
+	"main/config"
+	"main/handlers"
+	"main/middleware"
+	"main/repository"
+	"main/services"
 	"time"
 
 	"github.com/gin-contrib/cors"

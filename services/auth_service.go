@@ -2,10 +2,10 @@ package services
 
 import (
 	"errors"
-	"mini-upload-api/dto"
-	"mini-upload-api/models"
-	"mini-upload-api/repository"
-	"mini-upload-api/utils"
+	"main/dto"
+	"main/models"
+	"main/repository"
+	"main/utils"
 )
 
 type AuthService struct {

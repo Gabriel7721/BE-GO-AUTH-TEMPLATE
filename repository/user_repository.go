@@ -2,7 +2,7 @@ package repository
 
 import (
 	"errors"
-	"mini-upload-api/models"
+	"main/models"
 	"strings"
 )
 

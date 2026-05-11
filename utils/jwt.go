@@ -1,7 +1,7 @@
 package utils
 
 import (
-	"mini-upload-api/config"
+	"main/config"
 	"time"
 
 	"github.com/golang-jwt/jwt/v5"
@@ -19,7 +19,7 @@ func GenerateToken(userID int, email string) (string, error) {
 }
 
 func ParseToken(tokenString string) (*jwt.Token, error) {
-	return jwt.Parse(tokenString, func(token *jwt.Token) (interface{}, error) {
+	return jwt.Parse(tokenString, func(token *jwt.Token) (any, error) {
 		return []byte(config.JwtSecret), nil
 	})
 }
